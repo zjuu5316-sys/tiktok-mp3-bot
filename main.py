@@ -5,7 +5,7 @@ import threading
 from http.server import SimpleHTTPRequestHandler, HTTPServer
 
 # ⚠️ သင့်ရဲ့ Bot Token ကို ဒီမှာ ပြန်ထည့်ပါ
-BOT_TOKEN = 'YOUR_BOT_TOKEN_HERE'
+BOT_TOKEN = '8944676879:AAHoWm_ztJaa7t6nV-Ieq5jwBuSu3gJv52Q'
 bot = telebot.TeleBot(BOT_TOKEN)
 
 # --- Render ရဲ့ Free Tier မှာ Port Error မတက်အောင် ဝဘ်ဆိုက်အတု ဖွင့်ပေးခြင်း ---
